@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://....vercel.app_ |
+| **Web publicada** |https://digi-txirbil-project-fawn.vercel.app/|
 | **Usuarios de prueba** | _Ver la entrega en el aula virtual (nunca pongas contraseñas aquí)_ |
 
 ---
